@@ -1,6 +1,10 @@
 ### Hey there 👋
 
-**I'm Kha** — a fullstack developer from Vietnam. I build internal ERP systems for a retail chain, which is a fancy way of saying: if I get a line wrong, it's not the layout that breaks, it's someone's stock count and someone's money.
+**I'm Kha** — a fullstack developer from Vietnam, now building **LLM agents and RAG systems** for retail.
+
+🤖 **Currently:** [**product-advisor-agent**](https://github.com/CoderChicken1/product-advisor-agent) — a Vietnamese electronics advisor agent (LangGraph, tool calling, RAG) with a ground-truth eval set: retrieval hit@1 **0.702 → 0.912**.
+
+By day, I build internal ERP systems for a retail chain, which is a fancy way of saying: if I get a line wrong, it's not the layout that breaks, it's someone's stock count and someone's money.
 
 Most of my days look like this: take a spec from the BA, turn it into a schema, write the API, build the screens, then walk it through review, QC and go-live. I do both ends, so I get to see what each decision actually costs.
 
@@ -56,7 +60,7 @@ Also       ExcelJS for reports · webhooks & sync jobs · internal chat integrat
 
 My day job lives on a private company GitLab, so none of it is public. What you see on this profile is **personal and learning work**, mostly from 2023–2024 — I keep it around as a timestamp, not as a sample of where I am now.
 
-The one worth a look: [**my-portal**](https://github.com/CoderChicken1/my-portal) — a personal portal built with Next.js 15, Tailwind v4 and shadcn/ui.
+The one worth a look: [**product-advisor-agent**](https://github.com/CoderChicken1/product-advisor-agent) — an LLM agent for electronics retail, with every number in its README measured and reproducible. Also: [**my-portal**](https://github.com/CoderChicken1/my-portal) (Next.js 15, Tailwind v4, shadcn/ui).
 
 <br>
 
